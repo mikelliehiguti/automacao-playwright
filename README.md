@@ -15,7 +15,8 @@ npx playwright test
 | `npx playwright test` | roda tudo, sem interface |
 | `npx playwright test --headed` | roda com o navegador visível |
 | `npx playwright test --ui` | abre o modo interativo, para investigar passo a passo |
-| `npx playwright test primeiro` | roda só um arquivo |
+| `npx playwright test primeiro` | roda só os arquivos cujo caminho contém `primeiro` |
+| `npx playwright test -g "título"` | roda só os testes cujo nome contém `título` |
 | `npx playwright show-report` | abre o relatório da última execução |
 
 ## Decisões de configuração
