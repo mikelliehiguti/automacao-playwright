@@ -5,7 +5,7 @@ test('a página do Playwright abre com o título certo', async ({ page }) => {
   await expect(page).toHaveTitle(/Playwright/);
 });
 
-test('a página do Playwright abre com o título certo 2', async ({ page }) => {
+test('mostra o título da aba no terminal', async ({ page }) => {
   await page.goto('https://playwright.dev/');
 
   const titulo = await page.title();
